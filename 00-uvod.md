@@ -22,7 +22,7 @@ Komentár obsahuje 34 jednotiek v troch kapitolách. Pri každej jednotke je uve
 
 ## Systematika zákona
 
-Zákon je tzv. hromadnou novelou: článok I obsahuje samotný zákon o prepravovateľných tlakových zariadeniach (§ 1 – § 25), článok II menil zákon o správnych poplatkoch, článok III zákon o inšpekcii práce a článok IV určuje účinnosť. Štyri prílohy upravujú postup opätovného posúdenia zhody, zoznam nebezpečných tovarov mimo triedy 2, podobu označenia π a zoznam preberaných aktov EÚ.
+Zákon má článkovú štruktúru: článok I obsahuje samotný zákon o prepravovateľných tlakových zariadeniach (§ 1 – § 25), článok II menil zákon o správnych poplatkoch, článok III zákon o inšpekcii práce a článok IV určuje účinnosť. Štyri prílohy upravujú postup opätovného posúdenia zhody, zoznam nebezpečných tovarov mimo triedy 2, podobu označenia π a zoznam preberaných aktov EÚ.
 
 Článok I je členený do týchto celkov:
 
